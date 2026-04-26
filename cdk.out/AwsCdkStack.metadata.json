@@ -1,0 +1,164 @@
+{
+  "/AwsCdkStack": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:542 (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:542 (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/PostsTable/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PostsTableC82B36F0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Table2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/FetchPostsFunction/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "FetchPostsFunctionE1F8A5DC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Function2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:542 (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:542 (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/FetchPostsFunction/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "FetchPostsFunctionServiceRole48DA2883"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Function2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/AwsCdkStack/FetchPostsFunction/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "FetchPostsFunctionServiceRoleDefaultPolicyCA1CEB2C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...WrappedClass.grantWriteData in aws-cdk-lib...",
+        "C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:542 (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\SAURABH\\AppData\\Local\\Temp\\tmpfrvoxazl\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ]
+}

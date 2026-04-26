@@ -1,0 +1,34 @@
+{
+  "version": "53.0.0",
+  "files": {
+    "95ba791db5c7daa634672182ffd60e2809ba179997117c3c34048c7eba4ebd94": {
+      "displayName": "FetchPostsFunction/Code",
+      "source": {
+        "path": "asset.95ba791db5c7daa634672182ffd60e2809ba179997117c3c34048c7eba4ebd94",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-ef906de2": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "95ba791db5c7daa634672182ffd60e2809ba179997117c3c34048c7eba4ebd94.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "16fb66d949cb28aa7cd56ac877756099491978674c51b23d349d103d53c6231c": {
+      "displayName": "AwsCdkStack Template",
+      "source": {
+        "path": "AwsCdkStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-34aaf6dd": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "16fb66d949cb28aa7cd56ac877756099491978674c51b23d349d103d53c6231c.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
